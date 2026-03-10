@@ -1,0 +1,11 @@
+Analysis and mapping of molecular electrostatic potential by multiwfn + VMD 
+I. Analysis
+Import the *.fchk file into Multiwfn   
+12
+0
+
+II. Plotting
+Open VMD
+source ESPiso.vmd
+mol scaleminmax 0 1 min max(a.u.)
+Extensions——Visualization——Color Scale Bar
